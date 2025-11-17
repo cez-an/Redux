@@ -1,9 +1,4 @@
-console.log("hai broo");
-const buy_cake = 'BUY_CAKE';
+let arr = "ceza1232nne2313p";
 
-function buyCake() {
-    return {
-        type:buy_cake,
-        info:'one cake is bought',
-    }
-}
+let ans = arr.split("").filter((ch)=>/[a-zA-Z]/.test(ch)).join("");
+console.log(ans);
